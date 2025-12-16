@@ -1,0 +1,100 @@
+.chead{
+    display: flex;
+position: sticky;
+    height: 50px;
+    padding: 10px;
+    background-color: rgb(87, 72, 72);
+    color: whitesmoke;
+
+  gap: 17px;
+}
+.clog{
+    width: 40px;
+    height: 40px;
+}
+.ccname{
+    margin-left: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.cfooter{
+    position: fixed;
+left: 50%;
+color: whitesmoke;
+width: 100%;
+top: 100%;
+background-color: rgb(87, 72, 72);
+transform: translate(-50%,-98%);
+text-align: center;
+padding: 6px;
+
+}
+.cback-bn{
+    width: 30px;
+    height: 30px;
+}
+.cchat{
+    width: 30%;
+height: auto;
+background-color:rgb(183, 166, 166) ;
+    display: flex;
+    padding: 10px;
+    gap: 23px;
+    border-radius: 5px;
+    margin: 12px;
+    flex-direction: column;
+}
+.cchatimg{
+    width: 100%;
+    height: 330px;
+}
+.cbody{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 48px;
+}
+
+.cip{
+
+}
+.sendbn{
+    height: 37px;
+    width: 37px;
+    border-radius: 45%;
+}
+.sendbn >img{
+    height: 37px;
+    width: 37px;
+    border-radius: 45%;
+}
+.se{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.custom-file-input {
+    position: relative;
+    display: inline-block;
+    width: 40px; 
+    height: 40px; 
+    overflow: hidden;
+    cursor: pointer;
+    background: url('add.png') no-repeat center center;
+    background-size: cover;
+
+    border-radius: 5px;
+  }
+
+  .custom-file-input input[type="file"] {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+  }

@@ -1,0 +1,112 @@
+/* Info.css */
+.info-container {
+    max-width: 420px;
+    margin: 20px auto;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    font-family: 'Roboto', sans-serif;
+    overflow: hidden;
+  }
+  
+  .profile-section {
+    display: flex;
+    align-items: center;
+    background-color: #0088cc;
+    color: white;
+    padding: 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .profile-picture {
+    width: 64px;
+    height: 64px;
+    background-color: #d9d9d9;
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    border: 2px solid white;
+    margin-right: 16px;
+  }
+  
+  .channel-info h3 {
+    font-size: 20px;
+    margin: 0;
+    font-weight: 500;
+  }
+  
+  .channel-info p {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+    margin: 4px 0 0;
+  }
+  
+  .input-field,
+  .textarea-field {
+    font-size: 16px;
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    outline: none;
+  }
+  
+  .input-field {
+    background-color: #f0f0f0;
+  }
+  
+  .textarea-field {
+    background-color: #f0f0f0;
+    resize: none;
+    height: 80px;
+  }
+  
+  .actions-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px;
+    background-color: #ffffff;
+  }
+  
+  .action-button {
+    flex: 1;
+    margin: 0 8px;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .edit-button {
+    background-color: #25d366;
+    color: white;
+  }
+  
+  .edit-button:hover {
+    background-color: #20b358;
+  }
+  
+  .delete-button {
+    background-color: #d32f2f;
+    color: white;
+  }
+  
+  .delete-button:hover {
+    background-color: #b71c1c;
+  }
+  .action-button {
+    flex: 1;
+    margin: 0 8px;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }

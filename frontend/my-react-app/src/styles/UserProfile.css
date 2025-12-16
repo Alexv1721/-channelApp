@@ -1,0 +1,50 @@
+.user-profile-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgb(51, 54, 56);
+  }
+  
+  .user-profile-card {
+   position: absolute;
+   left: 50%;
+   top: 50%;
+   transform: translate(-50%,-50%);
+    background-color: rgb(33, 32, 32);
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+  }
+  
+  .user-profile-title {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: rgb(105, 155, 255); 
+  }
+  
+  .user-profile-info p {
+    font-size: 1rem;
+    margin: 10px 0;
+    color: rgb(15, 162, 178);
+  }
+  
+  .user-profile-logout-btn {
+    margin-top: 20px;
+    padding: 10px 15px;
+    font-size: 1rem;
+    color: #ffffff;
+    background-color: #d82124;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .user-profile-logout-btn:hover {
+    background-color: #d9363e;
+  }
+  
